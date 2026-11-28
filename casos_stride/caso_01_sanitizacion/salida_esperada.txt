@@ -1,0 +1,8 @@
+ACEPTADO: reporte_enero.txt
+RECHAZADO: ../config_critica.txt
+ACEPTADO: auditoria_red_2026.txt
+RECHAZADO: reporte;rm -rf /.txt
+RECHAZADO: ../../etc/passwd
+ACEPTADO: resumen_incidentes.txt
+TOTAL_ACEPTADOS: 3
+TOTAL_RECHAZADOS: 3

@@ -1,0 +1,6 @@
+reporte_enero.txt
+../config_critica.txt
+auditoria_red_2026.txt
+reporte;rm -rf /.txt
+../../etc/passwd
+resumen_incidentes.txt
