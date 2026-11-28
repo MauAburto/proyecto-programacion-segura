@@ -1,0 +1,171 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Página-1">
+    <mxGraphModel dx="1693" dy="911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#E53935;strokeWidth=2;verticalAlign=bottom;align=center;spacingBottom=6;fontSize=12;fontStyle=1;fontColor=#E53935;" value="Límite de confianza (Sandbox Docker — sin red, no-root, timeout)" vertex="1">
+          <mxGeometry height="270" width="820" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=8 6;html=1;strokeWidth=2;strokeColor=#E53935;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="545" as="sourcePoint" />
+            <mxPoint x="520" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#E53935;" value="Límite de confianza" vertex="1">
+          <mxGeometry height="22" width="150" x="190" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="P46" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 4;fillColor=default;strokeColor=#757575;strokeWidth=1.8;fontSize=11;fontStyle=1;" value="Recibir y&lt;br&gt;validar envío&lt;br&gt;(4.6 — Nivel 1)" vertex="1">
+          <mxGeometry height="120" width="130" x="20" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="E3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=13;fontStyle=1;" value="API de Análisis Estático&lt;br&gt;(Bandit / Semgrep) (3.0)" vertex="1">
+          <mxGeometry height="72" width="290" x="210" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="D3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=none;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Envíos de Analistas (D3)" vertex="1">
+          <mxGeometry height="48" width="230" x="240" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="D2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=none;strokeColor=default;strokeWidth=2;fontSize=13;fontStyle=1;" value="Casos y Scripts STRIDE (D2)" vertex="1">
+          <mxGeometry height="48" width="1135" x="565" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="D4" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=none;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Resultados y Bitácora Forense (D4)" vertex="1">
+          <mxGeometry height="52" width="250" x="1465" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="P471" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Ejecutar análisis&lt;br&gt;estático&lt;br&gt;(4.7.1)" vertex="1">
+          <mxGeometry height="130" width="130" x="290" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="P472" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Inicializar y&lt;br&gt;ejecutar script&lt;br&gt;(4.7.2)" vertex="1">
+          <mxGeometry height="130" width="130" x="595" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="P473" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Validar&lt;br&gt;sanitización&lt;br&gt;(4.7.3)" vertex="1">
+          <mxGeometry height="130" width="130" x="895" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="P474" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Verificar&lt;br&gt;estado final&lt;br&gt;(4.7.4)" vertex="1">
+          <mxGeometry height="130" width="130" x="1195" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="P475" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=2;fontSize=12;fontStyle=1;" value="Clasificar y&lt;br&gt;registrar veredicto&lt;br&gt;(4.7.5)" vertex="1">
+          <mxGeometry height="130" width="130" x="1525" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="LEG" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;strokeWidth=1;fontSize=11;" value="&lt;b&gt;DFD Nivel 2 — Desglose de (4.7) Auditar envío en Sandbox&lt;/b&gt; &amp;nbsp;|&amp;nbsp; Línea base = Petición / Flujo &amp;nbsp;|&amp;nbsp; &lt;font color=&quot;#1E88E5&quot;&gt;■ Azul = Respuesta / Dato retornado&lt;/font&gt; &amp;nbsp;|&amp;nbsp; Círculo punteado = Proceso invocador (Nivel 1) &amp;nbsp;|&amp;nbsp; Fxx = ID del inventario (7.1)" vertex="1">
+          <mxGeometry height="36" width="1150" x="20" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="F35" edge="1" parent="1" source="P46" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="P471" value="F35 ID de envío y&lt;br&gt;orden de auditoría">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F36" edge="1" parent="1" source="P471" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.067;exitDx=0;exitDy=0;entryX=0.3587;entryY=1.0;entryDx=0;entryDy=0;" target="D3" value="F36 Consulta script&lt;br&gt;por ID">
+          <mxGeometry relative="1" x="0.05" as="geometry">
+            <mxPoint x="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F37" edge="1" parent="1" source="D3" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.6413;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.067;entryDx=0;entryDy=0;" target="P471" value="F37 Archivo script&lt;br&gt;y SHA-256">
+          <mxGeometry relative="1" x="-0.05" as="geometry">
+            <mxPoint x="48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F38" edge="1" parent="1" source="P471" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.933;exitDx=0;exitDy=0;entryX=0.3879;entryY=0.0;entryDx=0;entryDy=0;" target="E3" value="F38 Script para&lt;br&gt;análisis estático">
+          <mxGeometry relative="1" x="-0.18" as="geometry">
+            <mxPoint x="-52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F39" edge="1" parent="1" source="E3" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.6121;exitY=0.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.933;entryDx=0;entryDy=0;" target="P471" value="F39 Reporte JSON de&lt;br&gt;vulnerabilidades">
+          <mxGeometry relative="1" x="0.18" as="geometry">
+            <mxPoint x="54" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F40" edge="1" parent="1" source="P471" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="P472" value="F40 Script verificado&lt;br&gt;(solo lectura)">
+          <mxGeometry relative="1" x="-0.16" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F44" edge="1" parent="1" source="P472" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="P473" value="F44 Salida stdout y&lt;br&gt;estado (OK / timeout)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F47" edge="1" parent="1" source="P473" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="P474" value="F47 Salida y resultado&lt;br&gt;de sanitización">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F50" edge="1" parent="1" source="P474" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="P475" value="F50 Resultados de las&lt;br&gt;3 fases dinámicas">
+          <mxGeometry relative="1" x="0.16" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F41" edge="1" parent="1" source="P471" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.9;exitY=0.8;exitDx=0;exitDy=0;entryX=0.1;entryY=0.8;entryDx=0;entryDy=0;" target="P475" value="F41 Reporte JSON estático y estado de integridad (fuera del Sandbox)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-12" as="offset" />
+            <Array as="points">
+              <mxPoint x="468" y="374" />
+              <mxPoint x="468" y="505" />
+              <mxPoint x="1485" y="505" />
+              <mxPoint x="1485" y="374" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F42" edge="1" parent="1" source="P472" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.067;exitDx=0;exitDy=0;entryX=0.0551;entryY=1.0;entryDx=0;entryDy=0;" target="D2" value="F42 Consulta inicio&lt;br&gt;y entradas">
+          <mxGeometry relative="1" x="0.18" as="geometry">
+            <mxPoint x="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F43" edge="1" parent="1" source="D2" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.1123;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.067;entryDx=0;entryDy=0;" target="P472" value="F43 Script inicio y&lt;br&gt;entradas (:ro)">
+          <mxGeometry relative="1" x="-0.18" as="geometry">
+            <mxPoint x="48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F45" edge="1" parent="1" source="P473" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.067;exitDx=0;exitDy=0;entryX=0.3194;entryY=1.0;entryDx=0;entryDy=0;" target="D2" value="F45 Consulta script&lt;br&gt;sanitización">
+          <mxGeometry relative="1" x="0.18" as="geometry">
+            <mxPoint x="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F46" edge="1" parent="1" source="D2" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.3767;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.067;entryDx=0;entryDy=0;" target="P473" value="F46 Script de&lt;br&gt;sanitización (:ro)">
+          <mxGeometry relative="1" x="-0.18" as="geometry">
+            <mxPoint x="52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F48" edge="1" parent="1" source="P474" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.067;exitDx=0;exitDy=0;entryX=0.5837;entryY=1.0;entryDx=0;entryDy=0;" target="D2" value="F48 Consulta script&lt;br&gt;estado final">
+          <mxGeometry relative="1" x="0.18" as="geometry">
+            <mxPoint x="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F49" edge="1" parent="1" source="D2" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.641;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.067;entryDx=0;entryDy=0;" target="P474" value="F49 Script estado&lt;br&gt;final (:ro)">
+          <mxGeometry relative="1" x="-0.18" as="geometry">
+            <mxPoint x="46" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F51" edge="1" parent="1" source="P475" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.067;exitDx=0;exitDy=0;entryX=0.8744;entryY=1.0;entryDx=0;entryDy=0;" target="D2" value="F51 Consulta salida&lt;br&gt;esperada">
+          <mxGeometry relative="1" x="0.18" as="geometry">
+            <mxPoint x="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F52" edge="1" parent="1" source="D2" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.9317;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.067;entryDx=0;entryDy=0;" target="P475" value="F52 Salida esperada&lt;br&gt;del caso">
+          <mxGeometry relative="1" x="-0.18" as="geometry">
+            <mxPoint x="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F53" edge="1" parent="1" source="P475" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=default;labelBackgroundColor=default;fontSize=11;exitX=0.25;exitY=0.933;exitDx=0;exitDy=0;entryX=0.37;entryY=0.0;entryDx=0;entryDy=0;" target="D4" value="F53 Veredicto, reporte&lt;br&gt;estático y evidencias">
+          <mxGeometry relative="1" x="0.22" as="geometry">
+            <mxPoint x="-66" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F54" edge="1" parent="1" source="D4" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=0.63;exitY=0.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.933;entryDx=0;entryDy=0;" target="P475" value="F54 Confirmación e ID&lt;br&gt;de auditoría">
+          <mxGeometry relative="1" x="-0.22" as="geometry">
+            <mxPoint x="58" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F55" edge="1" parent="1" source="P475" style="endArrow=classic;html=1;rounded=0;strokeWidth=1.5;strokeColor=#1E88E5;labelBackgroundColor=default;fontSize=11;fontColor=#1E88E5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="P46" value="F55 Veredicto y reporte final (Auditoría Exitosa / Auditoría Fallida)">
+          <mxGeometry relative="1" x="0.02" as="geometry">
+            <mxPoint y="-12" as="offset" />
+            <Array as="points">
+              <mxPoint x="1742" y="335" />
+              <mxPoint x="1742" y="710" />
+              <mxPoint x="85" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
