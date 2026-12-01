@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Enviar Remediación — Caso #{{ case.id }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <div class="mb-3">
+      <a href="/analyst/catalog" class="text-decoration-none text-secondary">&larr; Volver al catálogo</a>
+    </div>
+
+    <div class="card border-secondary shadow-sm">
+      <div class="card-header bg-dark border-secondary d-flex justify-content-between align-items-center">
+        <span class="fw-semibold">Entrega de Remediación — Caso #{{ case.id }}</span>
+        <span class="badge text-bg-warning text-dark">{{ case.stride_category }}</span>
+      </div>
+      <div class="card-body p-4">
+        <h1 class="h4 mb-2">{{ case.title }}</h1>
+        <p class="text-secondary mb-4">{{ case.description }}</p>
+
+        <form method="POST" action="/analyst/submit/{{ case.id }}" enctype="multipart/form-data" novalidate class="needs-validation">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() if csrf_token is defined else '' }}">
+
+          <div class="mb-3">
+            <label for="script_file" class="form-label fw-semibold">1. Script de remediación (.py, .sh, .js, .c, .cpp — máx. 2 MB)</label>
+            <input class="form-control" type="file" id="script_file" name="script_file" accept=".py,.sh,.js,.c,.cpp" required>
+            <div class="invalid-feedback" id="script_feedback">Selecciona un archivo de script válido (máx. 2 MB).</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="doc_file" class="form-label fw-semibold">2. Documento técnico de análisis (.pdf, .md, .txt — máx. 2 MB)</label>
+            <input class="form-control" type="file" id="doc_file" name="doc_file" accept=".pdf,.md,.txt" required>
+            <div class="invalid-feedback" id="doc_feedback">Adjunta tu documento técnico en PDF, Markdown o TXT (máx. 2 MB).</div>
+          </div>
+
+          <div class="mb-4">
+            <label for="notes" class="form-label">Notas adicionales (opcional)</label>
+            <textarea class="form-control" id="notes" name="notes" rows="3" maxlength="500" placeholder="Describe brevemente los controles aplicados..."></textarea>
+          </div>
+
+          <div class="d-flex justify-content-end gap-2">
+            <a href="/analyst/catalog" class="btn btn-outline-secondary">Cancelar</a>
+            <button type="submit" class="btn btn-success">Enviar a auditoría</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

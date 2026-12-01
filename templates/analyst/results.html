@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Mis Resultados — Portal del Analista{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <div>
+    <h1 class="h3 mb-1">Mis Envíos y Veredictos</h1>
+    <p class="text-secondary mb-0">Resultados de análisis estático y ejecución aislada en Sandbox Docker.</p>
+  </div>
+  <a href="/analyst/catalog" class="btn btn-primary">Nuevo envío</a>
+</div>
+
+<div class="table-responsive">
+  <table class="table table-dark table-hover align-middle border-secondary">
+    <thead>
+      <tr>
+        <th>ID Envío</th>
+        <th>Caso STRIDE</th>
+        <th>Fecha (UTC)</th>
+        <th>SHA-256</th>
+        <th>Veredicto</th>
+        <th>Detalle</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for sub in submissions %}
+      <tr>
+        <td class="font-monospace">#{{ sub.id }}</td>
+        <td>{{ sub.case_title }}</td>
+        <td class="small text-secondary">{{ sub.created_at }}</td>
+        <td class="font-monospace small text-secondary" title="{{ sub.sha256 }}">{{ sub.sha256[:12] }}…</td>
+        <td>
+          {% if sub.verdict == 'Auditoría Exitosa' %}
+            <span class="badge text-bg-success">Auditoría Exitosa</span>
+          {% elif sub.verdict == 'Auditoría Fallida' %}
+            <span class="badge text-bg-danger">Auditoría Fallida</span>
+          {% else %}
+            <span class="badge text-bg-secondary">{{ sub.verdict or 'En auditoría' }}</span>
+          {% endif %}
+        </td>
+        <td>
+          <button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#rep-{{ sub.id }}">
+            Ver informe
+          </button>
+        </td>
+      </tr>
+      <tr class="collapse" id="rep-{{ sub.id }}">
+        <td colspan="6" class="bg-dark p-3">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <strong class="small text-uppercase text-secondary">Análisis Estático (Bandit / Semgrep)</strong>
+              <pre class="code-preview bg-body-tertiary p-2 rounded mt-1 mb-0">{{ sub.static_summary or 'Sin hallazgos registrados.' }}</pre>
+            </div>
+            <div class="col-md-6">
+              <strong class="small text-uppercase text-secondary">Resultado Dinámico (Sandbox)</strong>
+              <pre class="code-preview bg-body-tertiary p-2 rounded mt-1 mb-0">{{ sub.dynamic_summary or 'Evaluación en curso o sin salida.' }}</pre>
+            </div>
+          </div>
+        </td>
+      </tr>
+      {% else %}
+      <tr>
+        <td colspan="6" class="text-center text-secondary py-4">Aún no has enviado propuestas de remediación.</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
